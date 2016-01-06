@@ -1,4 +1,4 @@
-[TFTFT Source Repo](http://misterdevo.github.io/TFTFT/tree/gh-pages)
+[TFTFT Source Repo](/MisterDevo/TFTFT/tree/gh-pages)
 
 #Welcome to the **_TFTFT_** wiki!
 ###Test For The First Time (TFTFT) : 
